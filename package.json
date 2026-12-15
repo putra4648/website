@@ -31,7 +31,7 @@
     "sharp": "^0.35.5",
     "tailwindcss": "^4.2.2",
     "theme-change": "^2.5.0",
-    "vue": "^3.5.32",
+    "vue": "^3.5.47",
     "vue-intlayer": "9.5.2"
   },
   "devDependencies": {
